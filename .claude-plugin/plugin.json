@@ -1,0 +1,11 @@
+{
+  "name": "authoring",
+  "description": "Skills for authoring things other than code: Marp slide presentations and designing new Claude Code skills.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jeonghyeon Ha"
+  },
+  "homepage": "https://github.com/HaJH/authoring-skills",
+  "repository": "https://github.com/HaJH/authoring-skills",
+  "license": "MIT"
+}
