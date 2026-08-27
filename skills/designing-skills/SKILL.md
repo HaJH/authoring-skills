@@ -4,7 +4,7 @@ description: >
   Use when creating a new skill or redesigning an existing one.
   Guides intent discovery, skill type selection, reference sourcing,
   and structure design through conversation before any writing begins.
-  Invoke with /designing-skills.
+  Invoke with /authoring:designing-skills.
 ---
 
 # Designing Skills

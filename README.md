@@ -6,8 +6,8 @@ Skills for authoring things other than code: Marp slide presentations and design
 
 | Skill | Use when |
 |---|---|
-| `/authoring:marp-presentation` | Use when creating slide presentations, pitch decks, or talk materials. Guides the full process from audience analysis through content structuring, visual enhancement, theming, and iterative polish. Use /marp-presentation to start or continue a presentation. |
-| `/authoring:designing-skills` | Use when creating a new skill or redesigning an existing one. Guides intent discovery, skill type selection, reference sourcing, and structure design through conversation before any writing begins. Invoke with /designing-skills. |
+| `/authoring:marp-presentation` | Use when creating slide presentations, pitch decks, or talk materials. Guides the full process from audience analysis through content structuring, visual enhancement, theming, and iterative polish. Use /authoring:marp-presentation to start or continue a presentation. |
+| `/authoring:designing-skills` | Use when creating a new skill or redesigning an existing one. Guides intent discovery, skill type selection, reference sourcing, and structure design through conversation before any writing begins. Invoke with /authoring:designing-skills. |
 
 ## Install
 

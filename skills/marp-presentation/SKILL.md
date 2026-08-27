@@ -4,7 +4,7 @@ description: >
   Use when creating slide presentations, pitch decks, or talk materials.
   Guides the full process from audience analysis through content structuring,
   visual enhancement, theming, and iterative polish.
-  Use /marp-presentation to start or continue a presentation.
+  Use /authoring:marp-presentation to start or continue a presentation.
 ---
 
 # Presentation Methodology
