@@ -1,7 +1,7 @@
 {
   "name": "authoring",
-  "description": "Skills for authoring things other than code: Marp slide presentations and designing new Claude Code skills.",
-  "version": "0.1.0",
+  "description": "문서와 스킬 작성, 작업에서 얻은 판단의 재사용 및 스킬 의존성 검사.",
+  "version": "0.2.0",
   "author": {
     "name": "Jeonghyeon Ha"
   },
